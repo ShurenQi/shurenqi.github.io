@@ -1,0 +1,80 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const { groups } = JSON.parse(
+  await fs.readFile(path.join(root, 'assets/research.json'), 'utf8')
+);
+const externalLinkAttributes = 'target="_blank" rel="noopener noreferrer"';
+const imageDescriptions = {
+  geoformer: 'Theoretical trade-off among invariance, scalability and discriminability, via pointwise collapse and spatial blindness.',
+  gauge: 'Original, intervened and composed trajectories across the world and its representation.'
+};
+const htmlEntities = {
+  '&': '&amp;',
+  '<': '&lt;',
+  '>': '&gt;',
+  '"': '&quot;',
+  "'": '&#39;'
+};
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, character => htmlEntities[character]);
+}
+
+function renderPaper(paper, groupId) {
+  const mainLink = paper.links.find(link => link.label === 'Paper') || paper.links[0];
+  const imageDescription = imageDescriptions[paper.id] || `Figure from ${paper.title}`;
+  const loading = groupId === 'foundational' ? 'eager' : 'lazy';
+  const authors = paper.authors
+    ? `<p class="paper-authors">${escapeHtml(paper.authors)}</p>`
+    : '';
+  const year = paper.year ? `, ${escapeHtml(paper.year)}` : '';
+  const noteItems = (paper.notes || [])
+    .map(note => `<span>${escapeHtml(note)}</span>`)
+    .join('<span class="note-divider" aria-hidden="true">·</span>');
+  const notes = noteItems ? `<p class="paper-notes">${noteItems}</p>` : '';
+  const links = paper.links
+    .map(link => `<a href="${escapeHtml(link.href)}" ${externalLinkAttributes}>${escapeHtml(link.label)}</a>`)
+    .join('');
+
+  return `<article class="paper" id="paper-${escapeHtml(paper.id)}">
+<figure class="paper-figure"><a href="${escapeHtml(mainLink.href)}" ${externalLinkAttributes} tabindex="-1"><img src="${escapeHtml(paper.image)}" alt="${escapeHtml(imageDescription)}" width="1000" height="420" loading="${loading}" decoding="async"></a></figure>
+<div class="paper-copy">
+<h4 class="paper-title"><a href="${escapeHtml(mainLink.href)}" ${externalLinkAttributes}>${escapeHtml(paper.title)}</a></h4>
+${authors}
+<p class="paper-venue"><em>${escapeHtml(paper.venueName || paper.venue)}</em>${year}</p>
+${notes}
+<div class="paper-links">${links}</div></div>
+</article>`;
+}
+
+function renderGroup(group) {
+  const hidden = group.id === 'foundational' ? '' : ' hidden';
+  const papers = group.papers
+    .filter(paper => !paper.hidden)
+    .map(paper => renderPaper(paper, group.id))
+    .join('\n');
+
+  return `
+<section class="paper-panel" id="panel-${group.id}" role="tabpanel" aria-labelledby="tab-${group.id}" tabindex="0"${hidden}>
+<h3 class="sr-only">${escapeHtml(group.context)}</h3><div class="paper-list">
+${papers}
+</div></section>`;
+}
+
+const markup = groups.map(renderGroup).join('\n');
+const input = process.argv[2] || path.join(root, 'index.htm');
+const output = process.argv[3] || input;
+const source = await fs.readFile(input, 'utf8');
+
+if (!source.includes('<!-- research-panels:start -->') || !source.includes('<!-- research-panels:end -->')) {
+  throw new Error('Missing research panel markers');
+}
+
+const result = source.replace(
+  /<!-- research-panels:start -->[\s\S]*?<!-- research-panels:end -->/,
+  `<!-- research-panels:start -->\n${markup}\n<!-- research-panels:end -->`
+);
+await fs.writeFile(output, result);

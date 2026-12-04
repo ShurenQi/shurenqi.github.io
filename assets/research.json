@@ -1,0 +1,317 @@
+{
+  "groups": [
+    {
+      "id": "global",
+      "label": "Global",
+      "context": "Fourier-like global representations",
+      "era": "1990s",
+      "description": "Orthogonal moments and rotation invariance.",
+      "papers": [
+        {
+          "id": "fmr",
+          "title": "Representing Noisy Image Without Denoising",
+          "authors": "Shuren Qi, Yushu Zhang, Chao Wang, Tao Xiang, Xiaochun Cao, Yong Xiang",
+          "venue": "TPAMI",
+          "venueName": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
+          "year": "2024",
+          "image": "assets/images/fmr.webp",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "https://arxiv.org/abs/2301.07409"
+            },
+            {
+              "label": "Code",
+              "href": "https://github.com/ShurenQi/FMR"
+            },
+            {
+              "label": "Award",
+              "href": "files/TPAMI2024.jpg"
+            },
+            {
+              "label": "TL;DR",
+              "href": "https://mp.weixin.qq.com/s/BS1N_vvIhLAD3Sa7Mv8O9g"
+            }
+          ]
+        },
+        {
+          "id": "diffusion-watermark",
+          "title": "Robust Yet Imperceptible Diffusion Watermarking for AI-Generated Image Verification",
+          "authors": "Shuren Qi, Wenying Wen, Mengxin Shen, Yushu Zhang, Fenglei Fan",
+          "venue": "TMM",
+          "venueName": "IEEE Transactions on Multimedia (TMM)",
+          "year": "2026",
+          "image": "assets/images/diffusion-watermark.webp",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "files/TMM2026.pdf"
+            }
+          ]
+        },
+        {
+          "id": "moment-survey",
+          "title": "A Survey of Orthogonal Moments for Image Representation: Theory, Implementation, and Evaluation",
+          "authors": "Shuren Qi, Yushu Zhang, Chao Wang, Jiantao Zhou, Xiaochun Cao",
+          "venue": "CSUR",
+          "venueName": "ACM Computing Surveys (CSUR)",
+          "notes": ["ESI Highly Cited", "Accepted in 1st round of peer review"],
+          "year": "2023",
+          "image": "assets/images/moment-survey.webp",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "https://arxiv.org/abs/2103.14799"
+            },
+            {
+              "label": "Code",
+              "href": "https://github.com/ShurenQi/MomentToolbox"
+            },
+            {
+              "label": "Zhihu",
+              "href": "https://zhuanlan.zhihu.com/p/402410540"
+            },
+            {
+              "label": "TL;DR",
+              "href": "https://mp.weixin.qq.com/s/ymAAzMQbWbKyuWz_r0wDBQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "label": "Local",
+      "context": "SIFT-like local representations",
+      "era": "2000s",
+      "description": "Dense invariant representations.",
+      "papers": [
+        {
+          "id": "dir",
+          "title": "A Principled Design of Image Representation: Towards Forensic Tasks",
+          "authors": "Shuren Qi, Yushu Zhang, Chao Wang, Jiantao Zhou, Xiaochun Cao",
+          "venue": "TPAMI",
+          "venueName": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
+          "year": "2023",
+          "image": "assets/images/dir.webp",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "https://arxiv.org/abs/2203.00913"
+            },
+            {
+              "label": "Code",
+              "href": "https://github.com/ShurenQi/DIR"
+            },
+            {
+              "label": "Award",
+              "href": "https://mp.weixin.qq.com/s/M6eUEF7Fyutx3ixM5fGyvg"
+            },
+            {
+              "label": "Media",
+              "href": "https://newsweb.nuaa.edu.cn/2022/0907/c738a291713/page.htm"
+            },
+            {
+              "label": "Reading List",
+              "href": "https://github.com/ChenqiKONG/Awesome-Image-Forensics"
+            },
+            {
+              "label": "TL;DR",
+              "href": "https://mp.weixin.qq.com/s/j5mn4PsRaKu7JLmp142p7g"
+            }
+          ]
+        },
+        {
+          "id": "atkscopes",
+          "title": "Atkscopes: Multiresolution Adversarial Perturbation as a Unified Attack on Perceptual Hashing and Beyond",
+          "authors": "Yushu Zhang, Yuanyuan Sun, Shuren Qi*, Zhongyun Hua, Wenying Wen, Yuming Fang",
+          "venue": "USENIX Security",
+          "venueName": "USENIX Security Symposium (USENIX Security)",
+          "notes": ["Artifacts: Available · Functional · Reproduced"],
+          "year": "2025",
+          "image": "assets/images/atkscopes.webp",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "https://www.usenix.org/conference/usenixsecurity25/presentation/zhang-yushu"
+            },
+            {
+              "label": "Code",
+              "href": "https://zenodo.org/records/15114114"
+            },
+            {
+              "label": "Artifact Appendix",
+              "href": "files/USENIX2025artifactappendix.pdf"
+            },
+            {
+              "label": "Slides",
+              "href": "files/USENIX2025slides.pdf"
+            },
+            {
+              "label": "TL;DR",
+              "href": "https://mp.weixin.qq.com/s/0hf-5WR4YbGFSrV3Gr9PjQ"
+            }
+          ]
+        },
+        {
+          "id": "hard-exif",
+          "title": "Hard EXIF: Protecting Image Authorship Through Metadata, Hardware, and Content",
+          "authors": "Yushu Zhang, Bowen Shi, Shuren Qi*, Xiangli Xiao, Ping Wang, Wenying Wen",
+          "venue": "TIP",
+          "venueName": "IEEE Transactions on Image Processing (TIP)",
+          "year": "2025",
+          "image": "assets/images/hard-exif.webp",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "https://ieeexplore.ieee.org/document/11114780"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hierarchical",
+      "label": "Hierarchical",
+      "context": "CNN-like hierarchical representations",
+      "era": "2010s",
+      "description": "Hierarchical invariance and discriminability.",
+      "papers": [
+        {
+          "id": "hir",
+          "title": "Transparent Vision: A Theory of Hierarchical Invariant Representations",
+          "authors": "Shuren Qi, Yushu Zhang, Chao Wang, Zhihua Xia, Xiaochun Cao, Fenglei Fan",
+          "venue": "ICCV",
+          "venueName": "International Conference on Computer Vision (ICCV)",
+          "year": "2025",
+          "image": "assets/images/hir.webp",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "files/ICCV2025.pdf"
+            },
+            {
+              "label": "Code",
+              "href": "https://github.com/ShurenQi/HIR"
+            },
+            {
+              "label": "Poster",
+              "href": "files/ICCV2025poster.pdf"
+            },
+            {
+              "label": "TL;DR",
+              "href": "https://mp.weixin.qq.com/s/Fkmj4BzcwcMe7NxLChaTlQ"
+            }
+          ]
+        },
+        {
+          "id": "boosting-invariants",
+          "title": "Boosting Geometric Invariants for Discriminative Forensics of Large-Scale Generated Visual Content",
+          "authors": "Shuren Qi, Chao Wang, Zhiqiu Huang, Yushu Zhang, Xiangyu Chen, Yi Zhang, Tieyong Zeng, Fenglei Fan",
+          "venue": "TIP",
+          "venueName": "IEEE Transactions on Image Processing (TIP)",
+          "year": "2025",
+          "image": "assets/images/boosting-invariants.webp",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "files/TIP2025a.pdf"
+            }
+          ]
+        },
+        {
+          "id": "inpainting-traces",
+          "title": "Revealing Photoshop Inpainting Traces Under JPEG Compressions",
+          "authors": "Yushu Zhang, Lu Zhang, Shuren Qi*, Xiangli Xiao, Wenying Wen",
+          "venue": "TIP",
+          "venueName": "IEEE Transactions on Image Processing (TIP)",
+          "year": "2026",
+          "image": "assets/images/inpainting-traces.webp",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "files/TIP2026.pdf"
+            },
+            {
+              "label": "TL;DR",
+              "href": "https://mp.weixin.qq.com/s/Hox4KaBpF_Oqew9R0Lyjcg"
+            }
+          ]
+        },
+        {
+          "id": "invariance-tutorial",
+          "title": "Rethink Deep Learning with Invariance in Data Representation",
+          "authors": "Shuren Qi, Fei Wang, Tieyong Zeng, Fenglei Fan",
+          "venue": "WWW Tutorial",
+          "venueName": "ACM Web Conference (WWW), Tutorial Track",
+          "year": "2025",
+          "image": "assets/images/invariance-tutorial.webp",
+          "links": [
+            {
+              "label": "Homepage",
+              "href": "https://shurenqi.github.io/wwwtutorial/"
+            },
+            {
+              "label": "Slides",
+              "href": "wwwtutorial/materials/fullslides.pdf"
+            },
+            {
+              "label": "Proposal",
+              "href": "https://dl.acm.org/doi/10.1145/3701716.3715861"
+            },
+            {
+              "label": "Teaser",
+              "href": "https://www.dropbox.com/scl/fo/yj261r2tefsatajs83ju5/ACIcJmjCZXqhFhvu2pLvu5w?dl=0&e=1&preview=WWW+Tutorial+Video+Teaser+by+ShurenQi.mp4&rlkey=noxe7toqy7konflqq9kbcy05r&st=q9241kft"
+            },
+            {
+              "label": "TL;DR",
+              "href": "https://mp.weixin.qq.com/s/ICPpEy9KQupg8o1dROoR3g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundational",
+      "label": "Foundational",
+      "context": "Transformer-like foundational representations",
+      "era": "2020s",
+      "description": "Geometric priors and intervention relations.",
+      "papers": [
+        {
+          "id": "geoformer",
+          "title": "Geometric Invariance Priors in Vision Transformers: Principles and Costs",
+          "authors": "Shuren Qi, Yushu Zhang, Yuming Fang, Xiaochun Cao, Fenglei Fan",
+          "venue": "Preprint",
+          "year": "2026",
+          "image": "assets/images/geoformer.webp",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "files/Preprint2026.pdf"
+            },
+            {
+              "label": "Code",
+              "href": "https://github.com/ShurenQi/GeoFormer"
+            }
+          ]
+        },
+        {
+          "id": "gauge",
+          "title": "Gauge and Connection: Interventions in World Model Representations",
+          "authors": "",
+          "venue": "Manuscript",
+          "year": "",
+          "image": "assets/images/gauge.webp",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "files/Gauge_and_Connection.pdf"
+            }
+          ],
+          "hidden": true
+        }
+      ]
+    }
+  ]
+}
