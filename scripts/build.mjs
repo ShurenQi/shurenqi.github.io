@@ -9,6 +9,7 @@ const { groups } = JSON.parse(
 const externalLinkAttributes = 'target="_blank" rel="noopener noreferrer"';
 const imageDescriptions = {
   geoformer: 'Theoretical trade-off among invariance, scalability and discriminability, via pointwise collapse and spatial blindness.',
+  'gated-transformers': 'Under a shared hidden dimension, fixed depth and common Value-channel budget, the gated-to-ungated minimum FFN-width ratio tends to zero as approximation accuracy improves.',
   gauge: 'Original, intervened and composed trajectories across the world and its representation.'
 };
 const htmlEntities = {
@@ -28,7 +29,7 @@ function renderPaper(paper, groupId) {
   const imageDescription = imageDescriptions[paper.id] || `Figure from ${paper.title}`;
   const loading = groupId === 'foundational' ? 'eager' : 'lazy';
   const authors = paper.authors
-    ? `<p class="paper-authors">${escapeHtml(paper.authors)}</p>`
+    ? `<p class="paper-authors">${escapeHtml(paper.authors).replace(/#/g, '<sup>#</sup>')}</p>`
     : '';
   const year = paper.year ? `, ${escapeHtml(paper.year)}` : '';
   const noteItems = (paper.notes || [])

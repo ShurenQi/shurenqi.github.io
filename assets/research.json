@@ -297,6 +297,20 @@
           ]
         },
         {
+          "id": "gated-transformers",
+          "title": "The Necessity of Gating in Permutation-Equivariant Transformers: Expressivity and Approximation",
+          "authors": "Junyong Deng#, Shuren Qi#, Minghua Yang, Yushu Zhang",
+          "venue": "Preprint",
+          "year": "2026",
+          "image": "assets/images/gated-transformers.svg",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "files/Preprint2026a.pdf"
+            }
+          ]
+        },
+        {
           "id": "gauge",
           "title": "Gauge and Connection: Interventions in World Model Representations",
           "authors": "",
