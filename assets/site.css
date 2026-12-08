@@ -107,6 +107,7 @@ a:focus-visible, button:focus-visible, [role="tabpanel"]:focus-visible { outline
 .paper-authors { font-size: 14px; line-height: 1.6; color: #6b6d75; margin: 0 0 8px; }
 .paper-venue { margin: 0 0 8px; font-size: 14px; line-height: 1.6; color: #53555e; }
 .paper-notes { display: flex; flex-wrap: wrap; column-gap: 8px; row-gap: 2px; margin: 0 0 8px; font-size: 13px; line-height: 1.6; color: var(--accent); }
+.paper-notes a { color: inherit; }
 .note-divider { color: #aaa5b1; }
 .paper-links { display: flex; flex-wrap: wrap; column-gap: 18px; row-gap: 5px; font-size: 14px; }
 .paper-panel.is-entering { animation: enter .18s ease-out; }

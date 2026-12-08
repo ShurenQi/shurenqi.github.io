@@ -33,7 +33,9 @@ function renderPaper(paper, groupId) {
     : '';
   const year = paper.year ? `, ${escapeHtml(paper.year)}` : '';
   const noteItems = (paper.notes || [])
-    .map(note => `<span>${escapeHtml(note)}</span>`)
+    .map(note => typeof note === 'string'
+      ? `<span>${escapeHtml(note)}</span>`
+      : `<a href="${escapeHtml(note.href)}" ${externalLinkAttributes}>${escapeHtml(note.label)}</a>`)
     .join('<span class="note-divider" aria-hidden="true">·</span>');
   const notes = noteItems ? `<p class="paper-notes">${noteItems}</p>` : '';
   const links = paper.links
