@@ -16,8 +16,17 @@
           "year": "2024",
           "notes": [
             {
-              "label": "Mentioned by DARPA",
-              "href": "https://www.youtube.com/watch?v=W3NLvHY-Z3I&t=521s"
+              "label": "Highlighted by DARPA",
+              "links": [
+                {
+                  "label": "Program Solicitation",
+                  "href": "https://govtribe.com/file/government-file/darpaps2422-darpa-ps-24-22-amend1-dot-pdf"
+                },
+                {
+                  "label": "Video Presentation",
+                  "href": "https://www.youtube.com/watch?v=W3NLvHY-Z3I&t=521s"
+                }
+              ]
             }
           ],
           "image": "assets/images/fmr.webp",
@@ -61,7 +70,10 @@
           "authors": "Shuren Qi, Yushu Zhang, Chao Wang, Jiantao Zhou, Xiaochun Cao",
           "venue": "CSUR",
           "venueName": "ACM Computing Surveys (CSUR)",
-          "notes": ["ESI Highly Cited", "Accepted in 1st round of peer review"],
+          "notes": [
+            "ESI Highly Cited",
+            "Accepted in 1st Round of Peer Review"
+          ],
           "year": "2023",
           "image": "assets/images/moment-survey.webp",
           "links": [
@@ -133,7 +145,9 @@
           "authors": "Yushu Zhang, Yuanyuan Sun, Shuren Qi*, Zhongyun Hua, Wenying Wen, Yuming Fang",
           "venue": "USENIX Security",
           "venueName": "USENIX Security Symposium (USENIX Security)",
-          "notes": ["Artifacts: Available · Functional · Reproduced"],
+          "notes": [
+            "USENIX Badges: Available · Functional · Reproduced"
+          ],
           "year": "2025",
           "image": "assets/images/atkscopes.webp",
           "links": [
@@ -183,6 +197,37 @@
       "era": "2010s",
       "description": "Hierarchical invariance and discriminability.",
       "papers": [
+        {
+          "id": "invariance-tutorial",
+          "title": "Rethink Deep Learning with Invariance in Data Representation",
+          "authors": "Shuren Qi, Fei Wang, Tieyong Zeng, Fenglei Fan",
+          "venue": "WWW Tutorial",
+          "venueName": "ACM Web Conference (WWW), Tutorial Track",
+          "year": "2025",
+          "image": "assets/images/invariance-tutorial.webp",
+          "links": [
+            {
+              "label": "Homepage",
+              "href": "https://shurenqi.github.io/wwwtutorial/"
+            },
+            {
+              "label": "Slides",
+              "href": "wwwtutorial/materials/fullslides.pdf"
+            },
+            {
+              "label": "Proposal",
+              "href": "https://dl.acm.org/doi/10.1145/3701716.3715861"
+            },
+            {
+              "label": "Teaser",
+              "href": "https://www.dropbox.com/scl/fo/yj261r2tefsatajs83ju5/ACIcJmjCZXqhFhvu2pLvu5w?dl=0&e=1&preview=WWW+Tutorial+Video+Teaser+by+ShurenQi.mp4&rlkey=noxe7toqy7konflqq9kbcy05r&st=q9241kft"
+            },
+            {
+              "label": "TL;DR",
+              "href": "https://mp.weixin.qq.com/s/ICPpEy9KQupg8o1dROoR3g"
+            }
+          ]
+        },
         {
           "id": "hir",
           "title": "Transparent Vision: A Theory of Hierarchical Invariant Representations",
@@ -245,33 +290,29 @@
           ]
         },
         {
-          "id": "invariance-tutorial",
-          "title": "Rethink Deep Learning with Invariance in Data Representation",
-          "authors": "Shuren Qi, Fei Wang, Tieyong Zeng, Fenglei Fan",
-          "venue": "WWW Tutorial",
-          "venueName": "ACM Web Conference (WWW), Tutorial Track",
-          "year": "2025",
-          "image": "assets/images/invariance-tutorial.webp",
+          "id": "aigc-survey",
+          "title": "Security and Privacy on Generative Data in AIGC: A Survey",
+          "authors": "Tao Wang, Yushu Zhang, Shuren Qi, Ruoyu Zhao, Zhihua Xia, Jian Weng",
+          "venue": "CSUR",
+          "venueName": "ACM Computing Surveys (CSUR)",
+          "year": "2024",
+          "notes": [
+            "ESI Highly Cited",
+            {
+              "prefix": "Highlighted by",
+              "label": "Austrian Parliament Report",
+              "href": "https://www.parlament.gv.at/dokument/fachinfos/zukunftsthemen/Generative_KI_und_Demokratie_Endbericht_2025.pdf#page=43"
+            }
+          ],
+          "image": "assets/images/aigc-survey.webp",
           "links": [
             {
-              "label": "Homepage",
-              "href": "https://shurenqi.github.io/wwwtutorial/"
+              "label": "Paper",
+              "href": "https://arxiv.org/abs/2309.09435"
             },
             {
-              "label": "Slides",
-              "href": "wwwtutorial/materials/fullslides.pdf"
-            },
-            {
-              "label": "Proposal",
-              "href": "https://dl.acm.org/doi/10.1145/3701716.3715861"
-            },
-            {
-              "label": "Teaser",
-              "href": "https://www.dropbox.com/scl/fo/yj261r2tefsatajs83ju5/ACIcJmjCZXqhFhvu2pLvu5w?dl=0&e=1&preview=WWW+Tutorial+Video+Teaser+by+ShurenQi.mp4&rlkey=noxe7toqy7konflqq9kbcy05r&st=q9241kft"
-            },
-            {
-              "label": "TL;DR",
-              "href": "https://mp.weixin.qq.com/s/ICPpEy9KQupg8o1dROoR3g"
+              "label": "Reading List",
+              "href": "https://github.com/Zoky-2020/Security_and_Privacy_in_AIGC"
             }
           ]
         }

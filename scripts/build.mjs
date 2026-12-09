@@ -7,6 +7,7 @@ const { groups } = JSON.parse(
   await fs.readFile(path.join(root, 'assets/research.json'), 'utf8')
 );
 const externalLinkAttributes = 'target="_blank" rel="noopener noreferrer"';
+const noteDivider = '<span class="note-divider" aria-hidden="true">·</span>';
 const imageDescriptions = {
   geoformer: 'Theoretical trade-off among invariance, scalability and discriminability, via pointwise collapse and spatial blindness.',
   'gated-transformers': 'Under a shared hidden dimension, fixed depth and common Value-channel budget, the gated-to-ungated minimum FFN-width ratio tends to zero as approximation accuracy improves.',
@@ -24,6 +25,14 @@ function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, character => htmlEntities[character]);
 }
 
+function renderNote(note) {
+  if (typeof note === 'string') return `<span>${escapeHtml(note)}</span>`;
+  if (note.href) return `<span>${escapeHtml(note.prefix)} <a href="${escapeHtml(note.href)}" ${externalLinkAttributes}>${escapeHtml(note.label)}</a></span>`;
+  const links = note.links
+    .map(link => `<a href="${escapeHtml(link.href)}" ${externalLinkAttributes}>${escapeHtml(link.label)}</a>`);
+  return `<span>${escapeHtml(note.label)}：${links.join(' and ')}</span>`;
+}
+
 function renderPaper(paper, groupId) {
   const mainLink = paper.links.find(link => link.label === 'Paper') || paper.links[0];
   const imageDescription = imageDescriptions[paper.id] || `Figure from ${paper.title}`;
@@ -33,10 +42,8 @@ function renderPaper(paper, groupId) {
     : '';
   const year = paper.year ? `, ${escapeHtml(paper.year)}` : '';
   const noteItems = (paper.notes || [])
-    .map(note => typeof note === 'string'
-      ? `<span>${escapeHtml(note)}</span>`
-      : `<a href="${escapeHtml(note.href)}" ${externalLinkAttributes}>${escapeHtml(note.label)}</a>`)
-    .join('<span class="note-divider" aria-hidden="true">·</span>');
+    .map(renderNote)
+    .join(noteDivider);
   const notes = noteItems ? `<p class="paper-notes">${noteItems}</p>` : '';
   const links = paper.links
     .map(link => `<a href="${escapeHtml(link.href)}" ${externalLinkAttributes}>${escapeHtml(link.label)}</a>`)
