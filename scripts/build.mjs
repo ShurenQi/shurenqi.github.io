@@ -10,7 +10,7 @@ const externalLinkAttributes = 'target="_blank" rel="noopener noreferrer"';
 const noteDivider = '<span class="note-divider" aria-hidden="true">·</span>';
 const imageDescriptions = {
   geoformer: 'Theoretical trade-off among invariance, scalability and discriminability, via pointwise collapse and spatial blindness.',
-  'dynamic-invariance': 'Colored feature transport under rotation from Fig. 5(a).',
+  'dynamic-invariance': 'Colored feature transport under rotation and mirroring from Fig. 5(a) and (b).',
   'gated-transformers': 'Under a shared hidden dimension, fixed depth and common Value-channel budget, the gated-to-ungated minimum FFN-width ratio tends to zero as approximation accuracy improves.',
   gauge: 'Original, intervened and composed trajectories across the world and its representation.'
 };
