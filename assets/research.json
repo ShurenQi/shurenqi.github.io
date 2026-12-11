@@ -326,6 +326,20 @@
       "description": "Geometric priors and intervention relations.",
       "papers": [
         {
+          "id": "dynamic-invariance",
+          "title": "Representing and Intervening: A Theory of Dynamic Invariance in World Models",
+          "authors": "Shuren Qi, Tianwei Zhang, Xiangyu Chen, Dayang Wang, and Fenglei Fan",
+          "venue": "Preprint",
+          "year": "2026",
+          "image": "assets/images/dynamic-invariance-transport.png",
+          "links": [
+            {
+              "label": "Paper",
+              "href": "files/Preprint2026b.pdf"
+            }
+          ]
+        },
+        {
           "id": "geoformer",
           "title": "Geometric Invariance Priors in Vision Transformers: Principles and Costs",
           "authors": "Shuren Qi, Yushu Zhang, Yuming Fang, Xiaochun Cao, Fenglei Fan",
