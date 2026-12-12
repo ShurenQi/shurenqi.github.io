@@ -31,7 +31,7 @@ function renderNote(note) {
   if (note.href) return `<span>${escapeHtml(note.prefix)} <a href="${escapeHtml(note.href)}" ${externalLinkAttributes}>${escapeHtml(note.label)}</a></span>`;
   const links = note.links
     .map(link => `<a href="${escapeHtml(link.href)}" ${externalLinkAttributes}>${escapeHtml(link.label)}</a>`);
-  return `<span>${escapeHtml(note.label)}：${links.join(' and ')}</span>`;
+  return `<span>${escapeHtml(note.label)}：${links.join(` ${noteDivider} `)}</span>`;
 }
 
 function renderPaper(paper, groupId) {
